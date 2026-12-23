@@ -209,7 +209,7 @@ a {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 35px;
-  background: var(--navy);
+  background: #ffffff;
 }
 
 .vision-card {
