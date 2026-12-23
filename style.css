@@ -293,46 +293,6 @@ a {
   border-color: rgba(203, 167, 94, 0.65);
   transform: translateY(-8px);
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
-}.development-card {
-  position: relative;
-  isolation: isolate;
-}
-
-.development-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  padding: 2px;
-  border-radius: inherit;
-
-  background: conic-gradient(
-    from 0deg,
-    transparent 0deg 300deg,
-    white 315deg 340deg,
-    transparent 355deg 360deg
-  );
-
-  -webkit-mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-
-  opacity: 0;
-  pointer-events: none;
-}
-
-.development-card:hover::before,
-.development-card:active::before {
-  opacity: 1;
-  animation: border-light 2.5s linear infinite;
-}
-
-@keyframes border-light {
-  to {
-    transform: rotate(360deg);
-  }
 }
 
 .development-card h3 {
