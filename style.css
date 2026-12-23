@@ -168,7 +168,7 @@ a {
 ========================= */
 
 .about-section {
-  padding: 110px 10%;
+  padding: 130px 10%;
   background: var(--navy-light);
 }
 
@@ -196,6 +196,7 @@ a {
 .about-content p:not(.section-label) {
   color: var(--muted);
   font-size: 17px;
+  line-height: 1.9;
   margin-bottom: 18px;
 }
 
