@@ -103,18 +103,14 @@ a {
 
   background:
     linear-gradient(
-      rgba(8, 13, 25, 0.82),
-      rgba(8, 13, 25, 0.90)
+      rgba(8, 13, 25, 0.48),
+      rgba(8, 13, 25, 0.76)
     ),
-    linear-gradient(
-      135deg,
-      #343b49,
-      #111827 55%,
-      #55504a
-    );
+    url('https://www.edenoasisrealty.com/wp-content/uploads/2025/04/Foreshore-02-1843x2048-1.jpg');
 
   background-size: cover;
-  background-position: center;
+  background-position: center 45%;
+  background-repeat: no-repeat;
 }
 
 .hero-content {
