@@ -170,7 +170,17 @@ a {
 
 .about-section {
   padding: 130px 10%;
-  background: var(--navy-light);
+
+  background:
+    linear-gradient(
+      rgba(8, 13, 25, 0.78),
+      rgba(8, 13, 25, 0.82)
+    ),
+    url('https://www.klethon.com/wp-content/uploads/2026/11/klethon-wm-terrace-duplex-2.jpg');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .about-content {
