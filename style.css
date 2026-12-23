@@ -513,17 +513,24 @@ a {
 /* PAGE TURN TRANSITION */
 
 .page-turn-enter {
-  animation: pageSlideLeft 0.7s ease-in-out;
+  animation: pageSlideLeft 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-origin: left center;
+  backface-visibility: hidden;
 }
 
 @keyframes pageSlideLeft {
-  from {
-    opacity: 0.5;
-    transform: translateX(100%);
+  0% {
+    opacity: 0.4;
+    transform: perspective(1200px) translateX(100%) rotateY(-8deg);
   }
 
-  to {
+  65% {
+    opacity: 0.9;
+    transform: perspective(1200px) translateX(-2%) rotateY(2deg);
+  }
+
+  100% {
     opacity: 1;
-    transform: translateX(0);
+    transform: perspective(1200px) translateX(0) rotateY(0);
   }
 }
