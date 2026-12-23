@@ -223,9 +223,9 @@ a {
 
   background:
     linear-gradient(
-      rgba(8, 13, 25, 0.70),
-      rgba(8, 13, 25, 0.80)
-    ),
+  rgba(8, 13, 25, 0.30),
+  rgba(8, 13, 25, 0.40)
+),
     url('https://images.pexels.com/photos/26763339/pexels-photo-26763339.jpeg');
 
   background-size: cover;
