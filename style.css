@@ -509,3 +509,21 @@ a {
     transform: translateY(0);
   }
 }
+
+/* PAGE TURN TRANSITION */
+
+.page-turn-enter {
+  animation: pageSlideLeft 0.7s ease-in-out;
+}
+
+@keyframes pageSlideLeft {
+  from {
+    opacity: 0.5;
+    transform: translateX(100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
