@@ -548,7 +548,8 @@ a {
 }
 
 .slide-three {
-  background-image: url('https://www.klethon.com/wp-content/uploads/2026/11/klethon-wm-f1-dusk.jpg');
+  .slide-three {
+  background-image: url('https://www.klethon.com/wp-content/uploads/2026/11/klethon-wm-built-duplex-1.jpg');
 }
 
 .hero::after {
