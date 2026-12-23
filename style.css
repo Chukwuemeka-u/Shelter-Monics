@@ -209,7 +209,18 @@ a {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 35px;
-  background: #ffffff;
+
+  background:
+    linear-gradient(
+      rgba(8, 13, 25, 0.70),
+      rgba(8, 13, 25, 0.80)
+    ),
+    url('https://images.pexels.com/photos/26763339/pexels-photo-26763339.jpeg');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 .vision-card {
