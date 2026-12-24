@@ -934,3 +934,20 @@ a {
   }
 
 }
+
+/* PROJECT STATUS COLOURS */
+
+.status-upcoming {
+  background: #d6a84b;
+  color: #111827;
+}
+
+.status-progress {
+  background: #3b82f6;
+  color: #ffffff;
+}
+
+.status-complete {
+  background: #16a34a;
+  color: #ffffff;
+}
