@@ -681,3 +681,25 @@ a {
   background: var(--gold);
   transform: translateX(5px);
 }
+
+@media (max-width: 768px) {
+
+  .development-image {
+    height: 180px;
+  }
+
+  .development-icon {
+    top: 145px;
+    width: 60px;
+    height: 60px;
+    font-size: 27px;
+  }
+
+  .development-content {
+    padding: 35px 65px 28px 22px;
+  }
+
+  .development-card h3 {
+    font-size: 20px;
+  }
+}
