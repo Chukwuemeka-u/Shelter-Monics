@@ -392,6 +392,11 @@ a {
   font-weight: 700;
   letter-spacing: 2px;
   text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer .logo:hover {
+  color: var(--gold-light);
 }
 
 .footer .logo span {
@@ -399,9 +404,11 @@ a {
 }
 
 .footer p {
-  color: var(--muted);
+  color: rgba(183, 186, 195, 0.8);
   font-size: 13px;
-  line-height: 1.6;
+  line-height: 1.8;
+  letter-spacing: 0.4px;
+  margin: 0;
 }
 
 /* =========================
@@ -565,4 +572,25 @@ a {
     opacity: 1;
     transform: perspective(1200px) translateX(0) rotateY(0);
   }
+}
+
+.contact-button {
+  display: inline-block;
+  padding: 17px 38px;
+  border-radius: 6px;
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold-light);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: all 0.35s ease;
+}
+
+.contact-button:hover {
+  background: var(--gold);
+  color: var(--navy);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(203, 167, 94, 0.2);
 }
