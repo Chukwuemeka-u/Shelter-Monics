@@ -703,3 +703,132 @@ a {
     font-size: 20px;
   }
 }
+
+/* =================================
+   OUR PROJECTS SECTION
+================================= */
+
+.projects-section {
+  padding: 110px 8%;
+  background: #080d19;
+}
+
+/* SECTION HEADING */
+
+.projects-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 45px;
+}
+
+.projects-heading h2 {
+  color: var(--white);
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.projects-heading p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* VIEW ALL BUTTON */
+
+.projects-button {
+  display: inline-block;
+  padding: 14px 25px;
+  border: 1px solid var(--gold);
+  border-radius: 6px;
+  color: var(--gold-light);
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.projects-button:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+/* PROJECT CARDS GRID */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* INDIVIDUAL PROJECT CARD */
+
+.project-card {
+  overflow: hidden;
+  border-radius: 16px;
+  background: #111827;
+  border: 1px solid rgba(203, 167, 94, 0.15);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* PROJECT IMAGE */
+
+.project-image {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.06);
+}
+
+/* PROJECT STATUS LABEL */
+
+.project-status {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  padding: 8px 15px;
+  background: var(--gold);
+  color: var(--navy);
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* PROJECT INFORMATION */
+
+.project-info {
+  padding: 25px;
+}
+
+.project-info h3 {
+  color: var(--white);
+  font-size: 19px;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.project-info p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
