@@ -876,3 +876,61 @@ a {
   }
 
 }
+
+/* MOBILE PROJECTS LAYOUT FIX */
+
+@media screen and (max-width: 768px) {
+
+  .projects-section {
+    padding: 75px 7%;
+  }
+
+  .projects-heading {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 20px;
+  }
+
+  .projects-heading h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+  }
+
+  .projects-heading p {
+    font-size: 15px;
+  }
+
+  .projects-button {
+    padding: 12px 22px;
+    font-size: 14px;
+  }
+
+  .projects-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 25px;
+    width: 100%;
+  }
+
+  .project-card {
+    width: 100%;
+  }
+
+  .project-image {
+    height: 230px;
+  }
+
+  .project-info {
+    padding: 24px;
+  }
+
+  .project-info h3 {
+    font-size: 20px;
+  }
+
+  .project-info p {
+    font-size: 15px;
+  }
+
+}
